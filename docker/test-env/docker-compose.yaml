@@ -47,3 +47,19 @@ services:
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka-1:29092
       KAFKA_CLUSTERS_1_NAME: dev2_cluster
       KAFKA_CLUSTERS_1_BOOTSTRAPSERVERS: kafka-2:29092
+
+  postgres:
+    image: postgres:17-alpine
+    restart: always
+    container_name: postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: micro
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
