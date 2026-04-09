@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Primary
 // Переопределенный dataSource для метрик БД
 
 @Configuration
-class DataSource {
+class DataSourceConfig {
     @Bean
     @Primary
     fun dataSource(realDataSource: HikariDataSource) =
