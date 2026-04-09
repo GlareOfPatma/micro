@@ -17,6 +17,7 @@ dependencies {
     implementation(libs.spring.boot.starter.jdbc)
     implementation(libs.spring.boot.starter.kafka)
     implementation(libs.spring.boot.starter.flyway)
+    implementation(libs.spring.boot.starter.validation)
     implementation(libs.datasource.proxy)
     implementation(libs.spring.boot.cloud.openfeign)
     implementation(libs.postgres.driver)

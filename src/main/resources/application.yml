@@ -28,5 +28,3 @@ logging:
   level:
     ru.luna: DEBUG
     org.springframework.kafka: DEBUG
-    org.flywaydb: DEBUG
-    org.springframework.boot.autoconfigure.flyway: DEBUG

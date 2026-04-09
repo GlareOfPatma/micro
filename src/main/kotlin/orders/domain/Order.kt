@@ -6,6 +6,6 @@ import java.util.Date
 data class Order(
     val id: Int,
     val state: OrderStates,
-    val total_price: BigDecimal,
-    val created_at: Date,
+    val totalPrice: BigDecimal,
+    val createdAt: Date,
 )
